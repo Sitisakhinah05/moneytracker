@@ -24,7 +24,8 @@ link:https://play.google.com/store/apps/details?id=com.freeman.moneymanager
 
 ## Screenshot Aplikasi
 **1. Login Screen**  
-![WhatsApp Image 2026-01-12 at 21 01 11 (1)](https://github.com/user-attachments/assets/3640db25-43b5-4675-a8da-5e5789129736)
+![login](https://github.com/user-attachments/assets/d6708f0f-1774-4d94-b91b-c844087a2714)
+
 
 
 **2. List Transaksi**  
