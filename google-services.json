@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "185683219621",
+    "project_id": "money-tracker-9f228",
+    "storage_bucket": "money-tracker-9f228.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:185683219621:android:00b17412ab7c523fa0294c",
+        "android_client_info": {
+          "package_name": "com.example.moneytracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMDl97GCkLj9HQvx2MUMi51p9H-8M8VRo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
