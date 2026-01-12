@@ -41,7 +41,7 @@ link:https://play.google.com/store/apps/details?id=com.freeman.moneymanager
 
 
 **5. Detail Transaksi**  
-![WhatsApp Image 2026-01-12 at 16 02 36](https://github.com/user-attachments/assets/553c564d-a261-4677-9998-1718df77d007)
+![detail](https://github.com/user-attachments/assets/48e041ad-a42b-4e04-be01-42a5693ab868)
 
 
 **6. Notifikasi**  
